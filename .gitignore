@@ -1,0 +1,8 @@
+build/
+.vscode/
+.cache/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
